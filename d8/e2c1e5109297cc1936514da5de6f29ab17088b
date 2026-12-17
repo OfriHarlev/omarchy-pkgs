@@ -1,0 +1,29 @@
+pkgbuilds/linux-omarchy-eevdf/0806-hwmon-it87-ite-it8613e-support.patch
+  s_bc9b26b65c70d8::t_0ea6c74c31b233 1-696
+pkgbuilds/linux-omarchy-eevdf/PKGBUILD
+  s_bc9b26b65c70d8::t_7657887a0bc95a 6,174,432,708
+pkgbuilds/linux-omarchy-muqss/0806-hwmon-it87-ite-it8613e-support.patch
+  s_bc9b26b65c70d8::t_cc8031bffc8ade 1-696
+pkgbuilds/linux-omarchy-muqss/PKGBUILD
+  s_bc9b26b65c70d8::t_b03090f9550194 6,174,432,708
+pkgbuilds/linux-omarchy/0806-hwmon-it87-ite-it8613e-support.patch
+  s_bc9b26b65c70d8::t_88b527ff60331a 1-696
+pkgbuilds/linux-omarchy/PKGBUILD
+  s_bc9b26b65c70d8::t_341d8b92905444 6,175,435,713
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d8e2c1e5109297cc1936514da5de6f29ab17088b",
+  "prompts": {},
+  "sessions": {
+    "s_bc9b26b65c70d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7a8c211a-5486-430f-a65a-2705eaffde74",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "OfriHarlev <2185678+OfriHarlev@users.noreply.github.com>"
+    }
+  }
+}
